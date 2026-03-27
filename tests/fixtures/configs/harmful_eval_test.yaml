@@ -1,0 +1,2 @@
+# Minimal config for evaluation tests — overrides val manifest to a tiny deterministic subset.
+val_manifest: tests/fixtures/manifests/harmful_content_guard_val_tiny.csv

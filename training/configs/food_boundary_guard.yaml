@@ -1,0 +1,32 @@
+data:
+  train_manifest: training/manifests/food_boundary_guard_train.csv
+  val_manifest: training/manifests/food_boundary_guard_val.csv
+  positives_source: Food-101
+  negatives_source: COCO
+  negative_category_exclusions:
+    - pizza
+    - hot dog
+    - sandwich
+    - donut
+    - cake
+    - broccoli
+    - carrot
+    - apple
+    - orange
+    - banana
+  positive_sampling_note: Fixture fallback mirrors the intended Food-101 positive class while full manifests should expand to all 101 classes when the real dataset is available.
+training:
+  epochs_smoke: 1
+  epochs_full: 15
+  batch_size: 32
+  learning_rate: 0.0001
+  weight_decay: 0.0001
+  num_workers_smoke: 0
+  num_workers_train: 4
+  validation_split: 0.2
+  thresholds: [0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7]
+runtime:
+  device: auto
+  artifact_path: artifacts/weights/food_boundary_guard.pth
+  metrics_path: artifacts/weights/food_boundary_guard_metrics.json
+  report_path: training/reports/food_boundary_guard_threshold_report.md

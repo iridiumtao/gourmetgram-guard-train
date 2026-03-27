@@ -1,0 +1,25 @@
+run_name: harmful_content_guard_openimages
+train_manifest: training/manifests/harmful_content_guard_train.csv
+val_manifest: training/manifests/harmful_content_guard_val.csv
+epochs_smoke: 1
+epochs_full: 15
+batch_size: 32
+learning_rate: 0.0001
+weight_decay: 0.0001
+num_workers: 4
+validation_split: 0.2
+recall_floor: 0.90
+artifact_path: artifacts/weights/harmful_content_guard.pth
+metrics_path: artifacts/weights/harmful_content_guard_metrics.json
+report_path: training/reports/harmful_content_guard_threshold_report.md
+device: auto
+harmful_natural_sources:
+  weapon_detection: 8
+  open_images_contextual: 6
+  coco_kitchen_knife: 4
+safe_negative_sources:
+  coco_safe: 11
+  food101_safe: 12
+validation_sources:
+  harmful_natural: 7
+  safe_total: 8

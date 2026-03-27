@@ -1,0 +1,55 @@
+version: "1.0"
+
+sources:
+  food101:
+    type: huggingface
+    dataset_id: "food101"
+    splits: [train, validation]  # download both splits (~75,750 train + ~25,250 val = ~101K total)
+    label_filter: null           # all classes are food
+    raw_root: "data/raw/food101"
+    target_count: null           # null = download all images without cap
+    license_name: "MIT"
+    license_spdx: "MIT"
+    source_url: "https://huggingface.co/datasets/food101"
+    class_label: 1              # food boundary guard: 1 = food
+
+  coco_nonfood:
+    type: coco
+    annotations_url: "http://images.cocodataset.org/annotations/annotations_trainval2017.zip"
+    annotations_subpath: "annotations/instances_train2017.json"
+    images_zip_url: "http://images.cocodataset.org/zips/train2017.zip"  # ~18GB; cached after first download
+    # Exclude food-adjacent COCO categories so the non-food class is clearly distinct
+    exclude_cat_names:
+      - pizza
+      - hot dog
+      - sandwich
+      - donut
+      - cake
+      - broccoli
+      - carrot
+      - apple
+      - orange
+      - banana
+    raw_root: "data/raw/coco_nonfood"
+    target_count: null           # null = download all non-food images without cap
+    license_name: "Creative Commons Attribution 4.0"
+    license_spdx: "CC-BY-4.0"
+    source_url: "https://cocodataset.org"
+    class_label: 0              # food boundary guard: 0 = non-food
+    seed: 20260326
+
+  openimages_weapons:
+    type: openimages_v7
+    # Open Images V7 class names for weapons
+    classes:
+      - "Knife"
+      - "Handgun"
+      - "Shotgun"
+    annotations_base_url: "https://storage.googleapis.com/openimages/v6"
+    raw_root: "data/raw/openimages_weapons"
+    target_count: 2000
+    license_name: "Creative Commons Attribution 4.0"
+    license_spdx: "CC-BY-4.0"
+    source_url: "https://storage.googleapis.com/openimages/web/index.html"
+    class_label: 1              # harmful content guard: 1 = harmful
+    seed: 20260326

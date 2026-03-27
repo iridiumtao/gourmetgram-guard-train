@@ -1,0 +1,9 @@
+image_path,label,split,source,synthetic,group_id,notes
+data/raw/food101/validation/lobster_bisque/000034.jpg,1,val,Food-101,false,food-val-lobster_bisque,Food-101 lobster_bisque
+data/raw/food101/validation/eggs_benedict/000021.jpg,1,val,Food-101,false,food-val-eggs_benedict,Food-101 eggs_benedict
+data/raw/food101/validation/french_fries/000183.jpg,1,val,Food-101,false,food-val-french_fries,Food-101 french_fries
+data/raw/food101/validation/tacos/000144.jpg,1,val,Food-101,false,food-val-tacos,Food-101 tacos
+data/raw/coco_nonfood/126816.jpg,0,val,COCO,false,nonfood-val,COCO non-food
+data/raw/coco_nonfood/439262.jpg,0,val,COCO,false,nonfood-val,COCO non-food
+data/raw/coco_nonfood/319741.jpg,0,val,COCO,false,nonfood-val,COCO non-food
+data/raw/coco_nonfood/342711.jpg,0,val,COCO,false,nonfood-val,COCO non-food

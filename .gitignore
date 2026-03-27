@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# OS
+.DS_Store
+
+# GSD planning (internal AI assistant state)
+.planning/
+.agents/
+
+# Training data (too large; regenerated from data sources)
+data/
+
+# Local environment overrides
+.env
+
+# Tool caches
+.pytest_cache/
+.ruff_cache/
+
+# Generated weights
+artifacts/weights/*.pth
+artifacts/weights/*.json

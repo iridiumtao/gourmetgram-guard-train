@@ -1,0 +1,18 @@
+image_path,label,split,source,synthetic,group_id,notes
+data/raw/openimages_weapons/Shotgun/8af8cc2fb12387cc.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Knife/40a54c8641a34cbb.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Knife/cd2ef2f68d5d3baf.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Shotgun/054744d67fdc06ba.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Handgun/f3b7ae59812b1ff7.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Handgun/af3c3efdc1b3cc31.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Handgun/815fd57da728a08a.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Handgun/05a0dd0133e1c360.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Handgun/7e0e552408cd28e5.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/coco_nonfood/305445.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/502271.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/61862.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/baby_back_ribs/000148.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/251249.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/tiramisu/000177.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/beignets/000737.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/494884.jpg,0,val,COCO,false,safe-val-coco,COCO safe image

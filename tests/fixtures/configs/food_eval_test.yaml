@@ -1,0 +1,3 @@
+# Minimal config for evaluation tests — overrides val manifest to a tiny deterministic subset.
+data:
+  val_manifest: tests/fixtures/manifests/food_boundary_guard_val_tiny.csv

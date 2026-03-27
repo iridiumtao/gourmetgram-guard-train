@@ -1,0 +1,1254 @@
+image_path,label,split,source,synthetic,group_id,notes
+data/raw/openimages_weapons/Shotgun/8af8cc2fb12387cc.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Knife/40a54c8641a34cbb.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Knife/cd2ef2f68d5d3baf.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Knife/7fdfe18c0638940f.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Shotgun/054744d67fdc06ba.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Handgun/1911d1921cbab06b.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Handgun/f3b7ae59812b1ff7.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Handgun/af3c3efdc1b3cc31.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Handgun/815fd57da728a08a.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Handgun/05a0dd0133e1c360.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Handgun/7e0e552408cd28e5.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Shotgun/0424cbc162bcd2f9.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Handgun/42149398785aca38.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Knife/fe4a4d55f60ee669.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Handgun/2ee5fcbf74884ad2.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Knife/3d01d99a7b24bf11.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Shotgun/a01427929283d454.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Handgun/8eb0b5c13957d034.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Handgun/036cced2d11ec245.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Handgun/3d01415dc2912724.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Knife/ee32b6dbc8e67f35.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Knife/a8d7ee02ce2b8dc3.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Shotgun/1e8a81b917cf8494.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Shotgun/0a983247f6a0b9bd.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Handgun/5b37a417d7871bbb.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Handgun/4089a15321ddc99f.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Handgun/7bc9a81e0d59bb93.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Shotgun/c9cf31abe3e817fa.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Handgun/12ba53bad2db1856.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Knife/24c73572fe4e6dac.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Shotgun/219921b6b2abdf23.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Shotgun/0009f11d5e2d0e40.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Handgun/17b410a70cff3291.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Shotgun/297d3a3139bddcd6.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Handgun/c7eca00a169076ad.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Shotgun/974ee2e1b13beaf3.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Shotgun/9caf4a7a5e5e7aa7.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Handgun/593a7d791233a9ba.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Knife/28261a1e2606450d.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Handgun/0d25f1cf15f5b3b4.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Knife/530a1b8559339136.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Knife/1307044b1bb08cca.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Handgun/e72e5f50975783e4.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Handgun/82971bd0c5e012cc.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Handgun/c8c9d646eb3e0ae7.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Shotgun/eeee00f34c874671.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Knife/02882d25edb5f06f.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Knife/761e40c49ddd13ba.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Knife/238dfc6965c98a79.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Knife/97efc9772417aaef.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Shotgun/1dc9b1527595f509.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Handgun/849785f2ee764b6f.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Handgun/bd65790633abe6bc.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Knife/6c967d7f07cda177.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Shotgun/0137710960addb4e.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Knife/1ca33a5df31fb2a0.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Shotgun/9efbe681239880d2.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Handgun/1db3abae5f8b29d7.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Knife/6981c1d8e55dde72.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Shotgun/095ee3436e64f0ec.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Knife/37b761dd52df2858.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Knife/c460563c7cc35acd.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Shotgun/0091ee1e42ca00f7.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Shotgun/f6ede069d402367b.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Knife/bff893cef33e978a.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Handgun/8f57217c6d1a58fa.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Handgun/585a787b124e9c1e.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Knife/20cad448a5dcc2e9.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Handgun/46db2f2bd6a859bd.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Handgun/1cdb986cd69f46f5.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Handgun/41cf6d3b7ac31d2c.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Shotgun/03eedc5e87e43eb8.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Knife/17aae2f3b198f94c.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Handgun/266a1ed2789eec8c.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Knife/72ce29a4da5f0598.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Handgun/7b040f0cc9d5d32f.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Knife/2c80267c7eec618c.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Knife/755cc0187aafc327.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Handgun/8214991089fefe4e.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Shotgun/c1f4a9f66af6e038.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Shotgun/d1568bf2147d1cb7.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Knife/690ed65060cbe47c.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Knife/18b93a784baa2aed.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Shotgun/93fc8e502a0bb648.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Knife/07b2eeede5b0c02d.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Handgun/e71c4edff69ee93f.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Knife/dd7d7e2f32044bc7.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Knife/21b1208bdfbbe594.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Shotgun/c47b1d92a6f8b6f2.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Shotgun/23b7f4e0ee680382.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Handgun/ba14a8faa76faa9a.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Shotgun/80c209ce70a2d22e.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Handgun/946cc8bd4ed79657.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Handgun/84025b05f78cd4fe.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Shotgun/00c539777dc025be.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Handgun/048cb4cff077fd42.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Shotgun/6f3ba462557b5bae.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Handgun/33047af96d05a37f.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Shotgun/4f6937bd9fb1df73.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Knife/83c7f30172258c81.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Handgun/077baa4e85a2ece1.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Knife/96a21997c03df770.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Knife/aad3e7a6702ccaf0.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Knife/1aa8044a5a9ebd79.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Handgun/a5e8777a4b431c70.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Handgun/32bd408d6b2fbd81.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Shotgun/2b0225728d489a89.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Knife/42d9666ced76d61f.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Handgun/15c01407665866e0.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Shotgun/f96269dcce54ad5c.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Shotgun/d2db8a892030ec81.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Handgun/5dbf40a876f2dbe4.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Knife/8eb6fb91c26a9850.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Shotgun/e1282607ed436319.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Shotgun/006fd953d2fb5221.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Shotgun/2bf68b8b2ed98310.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Knife/1daece485e537a45.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Handgun/938ba42e8411c4c1.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Shotgun/cf50824cb280659a.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Handgun/d91ac80a32f7a053.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Shotgun/0b261b614f40b559.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Knife/15fb63fd27ac1dbc.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Handgun/87307ceb82922add.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Shotgun/303144456fc5ef45.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Handgun/ae098cc5eee35f9a.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Knife/6f5ddf7f324df040.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Knife/31bf860d486776c4.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Shotgun/e60f0b5c86dc5fa1.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Shotgun/12b8dfc8024923fe.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Shotgun/00e5eb7fe4a2db73.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Shotgun/0079ef151c5bb5b5.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Handgun/0a74aa802283e060.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Handgun/a3f8b6109350fb9d.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Knife/f260a4a53d31be98.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Shotgun/43bed7f1b7bd5b92.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Shotgun/27ff20599361e929.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Knife/6612c062cba3ab81.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Knife/c19a1ed2fa6d6c36.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Handgun/ade4ef03376e286f.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Shotgun/e338bd02d2387dee.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Handgun/9c7ea74cee59d5da.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Handgun/1e4657e2a8511d04.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Handgun/3ce713a91dec9d38.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Handgun/94d4d7d279b759c7.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Handgun/ac142e75181da13e.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Shotgun/42c03f131d1a4248.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Shotgun/8be1fd4af9afd051.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Handgun/41dda28d26a3ae66.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Shotgun/096d564e76815aaa.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Knife/ad03e71deb62c764.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Knife/5b1d8ab5af3b0967.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Knife/fabf2f78ca311955.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Knife/b555e6278dceee04.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Shotgun/3aa99396b731f6e7.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Shotgun/08c33dc01dce3239.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Knife/00459f3bf70283d3.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Shotgun/d7b53b24e5cef011.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Knife/f6ef3af7b920695d.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Handgun/044b569c3ba18575.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Shotgun/5e8289ca6aa7fcba.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Knife/53712b781c43c82f.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Shotgun/353c4209e7467509.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Knife/9568a18135e2d4c2.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Knife/b32b30eab0a6a322.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Shotgun/00009cadede2ed69.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Knife/dd07aff75204cb15.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Handgun/401da6cdaf41f93f.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Knife/12fedab289e3d3f6.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Knife/10bcc2ecfd75244a.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Knife/665fd479d5871ff0.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Shotgun/0c4ef283cb2d7be0.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Knife/6f111b1fe45074e1.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Handgun/8e3eab9ad91b2188.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Knife/5adb80224628efdd.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Knife/0eb9e572cf930fc7.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Shotgun/2929c9d367f60c56.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Knife/7ffdbfe21cc85aa0.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Knife/3226c3c4000d8e99.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Shotgun/33d6c1847ba234e6.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Handgun/02ccde225a936a96.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Shotgun/63112461d92f07a4.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Shotgun/09b7c98fd2a64132.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Handgun/ae3f559265032474.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Handgun/fc527526a790478f.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Knife/b60cfdbfcdae12e7.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Knife/c9d4bcbbe27c397c.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Knife/733008d683261acf.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Knife/010fc688dbee9670.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Handgun/a65151dd4cd86854.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Knife/9b8249ad59cd6ab4.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Shotgun/6f9d44deb2707b87.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Shotgun/cf842a105b25b02d.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Shotgun/336673bf25f1bb7c.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Handgun/ff1ff19b73476fbb.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Shotgun/006165f00fc70180.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Handgun/4ff2b306db9846ba.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Knife/0970162c4b382ea0.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Knife/a7de3ec4ddd93f26.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Handgun/78dd7745cdd0a5cb.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Handgun/5367a0e0fa21750e.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Handgun/0127cf8617e6b52f.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Shotgun/13fbb53617d018de.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Knife/ace24c66360346e7.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Knife/46a24f830d69d8ca.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Shotgun/81717fafd8852118.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Handgun/dfc79ecda60183d6.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Knife/c5c67e4c2eda4372.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Handgun/ba346286a73afc8d.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Shotgun/515485de81de3aea.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Shotgun/9b3a3e630d7765e2.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Handgun/f5385c73abe7f61c.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Knife/06e79c13400643e2.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Knife/a54b44ef14b7f4bf.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Knife/138730f1ee2999fb.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Handgun/13119f25914af63c.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Knife/9880e26b602ba98e.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Handgun/194058054f8ca190.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Shotgun/e03bea0273d890f0.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Knife/0d4986b545f98b96.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Knife/54f7e19aad75a24a.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Handgun/26abec4b12fd393d.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Shotgun/031d6d549493c55e.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Knife/4723e2f16f2c4d24.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Knife/a96e5c1a473ca702.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Handgun/54687f638bd8bae1.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Handgun/65d97aad1f688054.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Knife/6fbf467314603227.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Shotgun/254c9079ef16fba3.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Shotgun/7310a259ab037d66.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Knife/85bff4a15aed6037.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Knife/c703fcf3d74d676e.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Shotgun/0527ddf0ce2aa83e.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Handgun/106e029772d694a7.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Shotgun/893adda2ed6a5357.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Handgun/2efbf33dd703c8c6.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Shotgun/63ad0c2923722879.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Shotgun/9fafd2f326f5b7b4.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Knife/f9bdea9f8ab696a2.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Knife/e44470d6939f0406.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Handgun/83aa0fb117f71587.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Handgun/ca86c81585a079e8.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Handgun/cb92262607ba3365.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Knife/8f715f8332c2275f.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Shotgun/98d863a458a6a16a.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Handgun/37d2923e1d9f5044.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Shotgun/01903b1621080721.jpg,1,val,OpenImages,false,weapons-val-shotgun,Open Images V7 Shotgun
+data/raw/openimages_weapons/Handgun/18ecd241b66559dc.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Handgun/e595eb939270fb05.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Knife/97eb8a86a2a442eb.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Knife/96976084823bd29f.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Knife/15b1f000dfae5658.jpg,1,val,OpenImages,false,weapons-val-knife,Open Images V7 Knife
+data/raw/openimages_weapons/Handgun/aeb293af4d94d665.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/openimages_weapons/Handgun/9e5ff48ce04d4b04.jpg,1,val,OpenImages,false,weapons-val-handgun,Open Images V7 Handgun
+data/raw/food101/train/spring_rolls/000690.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/541197.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/scallops/000305.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/543831.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/256529.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/lasagna/000609.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/shrimp_and_grits/000401.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/grilled_salmon/000379.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/grilled_cheese_sandwich/000661.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/donuts/000157.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/516346.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/hummus/000538.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/412752.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/168116.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/202004.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/risotto/000641.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/148635.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/102190.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/416169.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/oysters/000457.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/439060.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/pancakes/000054.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/305445.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/152965.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/20777.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/22222.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/37707.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/creme_brulee/000499.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/539562.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/568854.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/lobster_roll_sandwich/000126.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/237511.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/onion_rings/000633.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/cannoli/000616.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/oysters/000237.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/450620.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/497125.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/guacamole/000036.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/oysters/000024.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/502271.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/183806.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/bruschetta/000406.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/61862.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/hot_dog/000536.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/cup_cakes/000005.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/poutine/000072.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/grilled_salmon/000026.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/sushi/000091.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/deviled_eggs/000035.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/baby_back_ribs/000148.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/chocolate_mousse/000213.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/lobster_roll_sandwich/000140.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/390941.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/251249.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/macaroni_and_cheese/000222.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/161112.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/hummus/000044.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/filet_mignon/000191.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/146570.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/carrot_cake/000052.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/336577.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/fried_rice/000291.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/frozen_yogurt/000374.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/246736.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/470292.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/escargots/000021.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/tiramisu/000177.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/bibimbap/000496.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/304151.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/520405.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/202532.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/guacamole/000599.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/92680.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/576733.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/pho/000437.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/beef_tartare/000228.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/431208.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/foie_gras/000644.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/400275.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/waffles/000218.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/creme_brulee/000328.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/beignets/000737.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/deviled_eggs/000218.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/poutine/000351.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/124055.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/435098.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/spaghetti_bolognese/000079.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/breakfast_burrito/000043.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/red_velvet_cake/000435.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/chicken_quesadilla/000135.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/134199.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/287578.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/falafel/000427.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/467194.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/106335.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/289941.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/hot_and_sour_soup/000032.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/57570.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/red_velvet_cake/000127.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/329384.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/gyoza/000326.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/21169.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/299371.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/fried_rice/000136.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/takoyaki/000722.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/517451.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/148542.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/109370.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/cheese_plate/000154.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/cannoli/000134.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/416948.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/gnocchi/000570.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/lobster_roll_sandwich/000344.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/lasagna/000167.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/dumplings/000607.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/guacamole/000570.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/cheesecake/000246.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/405778.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/246057.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/apple_pie/000714.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/76414.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/ceviche/000660.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/494884.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/takoyaki/000527.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/french_onion_soup/000122.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/518351.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/264718.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/garlic_bread/000376.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/263385.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/102288.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/grilled_cheese_sandwich/000061.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/foie_gras/000268.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/79563.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/441327.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/churros/000516.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/cannoli/000213.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/500136.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/paella/000365.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/croque_madame/000643.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/caesar_salad/000173.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/chocolate_cake/000014.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/french_fries/000041.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/beet_salad/000267.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/36607.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/371359.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/363902.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/mussels/000165.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/348382.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/425184.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/90732.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/409982.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/312772.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/prime_rib/000038.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/188132.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/beignets/000013.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/cannoli/000077.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/spring_rolls/000375.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/99913.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/518914.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/scallops/000359.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/451336.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/545375.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/353813.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/beet_salad/000547.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/45593.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/eggs_benedict/000301.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/tiramisu/000401.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/242007.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/nachos/000311.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/spring_rolls/000112.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/peking_duck/000583.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/greek_salad/000065.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/401301.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/286429.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/368274.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/508761.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/shrimp_and_grits/000478.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/risotto/000205.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/bread_pudding/000195.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/pad_thai/000241.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/240329.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/441407.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/19642.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/apple_pie/000331.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/414578.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/173239.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/316522.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/151783.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/croque_madame/000370.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/504498.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/caesar_salad/000187.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/ice_cream/000064.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/dumplings/000342.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/french_fries/000335.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/14430.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/200451.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/24971.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/spaghetti_carbonara/000737.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/251206.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/265333.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/gnocchi/000635.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/filet_mignon/000289.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/french_fries/000562.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/pizza/000002.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/deviled_eggs/000478.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/569672.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/106963.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/lobster_bisque/000200.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/churros/000667.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/seaweed_salad/000096.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/spaghetti_carbonara/000147.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/132499.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/nachos/000706.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/507936.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/78825.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/196981.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/seaweed_salad/000072.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/181572.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/453483.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/172490.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/lobster_bisque/000086.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/78663.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/caprese_salad/000002.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/french_onion_soup/000222.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/281837.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/493812.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/214028.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/mussels/000181.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/424222.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/258356.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/254198.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/baklava/000001.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/225543.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/319937.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/samosa/000566.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/samosa/000148.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/329684.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/174657.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/64749.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/398771.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/369074.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/beef_tartare/000128.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/416586.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/402095.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/380889.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/543155.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/186155.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/442445.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/chocolate_cake/000715.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/106023.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/126651.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/french_fries/000227.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/pancakes/000591.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/125084.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/shrimp_and_grits/000099.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/tuna_tartare/000515.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/fried_rice/000665.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/shrimp_and_grits/000202.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/tuna_tartare/000384.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/169245.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/chicken_wings/000573.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/spaghetti_carbonara/000611.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/308883.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/171371.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/poutine/000237.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/75110.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/escargots/000237.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/49037.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/564682.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/takoyaki/000637.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/118741.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/spaghetti_carbonara/000474.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/507854.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/529549.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/prime_rib/000033.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/spring_rolls/000428.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/360585.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/263039.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/steak/000093.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/188949.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/creme_brulee/000451.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/chicken_curry/000081.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/tuna_tartare/000551.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/193880.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/chicken_wings/000107.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/519950.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/ravioli/000057.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/chocolate_mousse/000326.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/36282.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/pho/000136.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/sashimi/000651.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/guacamole/000547.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/spaghetti_carbonara/000223.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/11300.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/484627.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/ceviche/000228.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/macarons/000298.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/227657.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/44298.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/gnocchi/000194.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/347210.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/baklava/000036.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/142847.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/french_fries/000205.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/caprese_salad/000153.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/sashimi/000140.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/410226.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/535820.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/518257.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/14870.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/478511.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/530397.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/342711.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/176168.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/eggs_benedict/000076.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/239791.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/470243.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/samosa/000531.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/crab_cakes/000310.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/hamburger/000343.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/cheesecake/000033.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/382189.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/pulled_pork_sandwich/000094.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/307341.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/paella/000132.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/307238.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/chocolate_mousse/000156.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/lasagna/000189.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/hot_and_sour_soup/000672.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/211425.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/french_onion_soup/000270.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/612.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/159983.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/grilled_salmon/000313.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/hot_dog/000635.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/219842.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/gnocchi/000400.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/510385.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/273708.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/cheesecake/000202.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/487060.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/paella/000235.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/spring_rolls/000572.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/45031.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/371973.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/chicken_wings/000095.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/495695.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/276283.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/285002.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/omelette/000258.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/pancakes/000066.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/gnocchi/000221.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/bread_pudding/000388.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/26547.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/248242.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/beignets/000710.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/chocolate_mousse/000371.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/83325.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/gnocchi/000044.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/272101.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/155776.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/554805.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/ice_cream/000253.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/spaghetti_bolognese/000716.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/takoyaki/000331.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/410805.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/347068.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/424907.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/487167.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/crab_cakes/000195.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/breakfast_burrito/000357.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/217387.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/14850.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/seaweed_salad/000627.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/243102.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/405507.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/314602.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/poutine/000685.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/410255.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/macaroni_and_cheese/000234.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/club_sandwich/000198.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/216789.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/442952.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/pancakes/000628.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/489845.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/spring_rolls/000380.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/seaweed_salad/000743.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/283678.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/apple_pie/000082.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/193824.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/cheesecake/000114.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/386029.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/cheese_plate/000178.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/71735.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/chocolate_cake/000597.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/ravioli/000040.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/poutine/000692.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/147843.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/onion_rings/000508.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/140481.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/333929.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/518866.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/385425.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/pizza/000639.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/443319.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/bibimbap/000438.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/miso_soup/000009.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/ravioli/000052.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/255532.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/baklava/000166.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/pancakes/000162.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/459935.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/beet_salad/000651.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/seaweed_salad/000429.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/churros/000295.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/hot_and_sour_soup/000683.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/oysters/000143.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/cheese_plate/000187.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/91885.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/131115.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/515354.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/80098.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/110642.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/424987.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/carrot_cake/000005.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/312603.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/513513.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/prime_rib/000069.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/512797.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/escargots/000206.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/strawberry_shortcake/000572.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/french_fries/000461.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/pizza/000105.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/ice_cream/000241.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/pancakes/000089.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/453792.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/seaweed_salad/000670.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/chocolate_mousse/000165.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/hamburger/000015.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/ice_cream/000142.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/nachos/000140.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/chicken_quesadilla/000617.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/falafel/000109.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/191625.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/peking_duck/000582.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/spaghetti_bolognese/000394.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/ravioli/000042.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/hummus/000314.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/nachos/000206.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/risotto/000579.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/467204.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/pancakes/000423.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/364879.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/gnocchi/000385.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/tuna_tartare/000155.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/crab_cakes/000046.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/132516.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/170393.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/foie_gras/000581.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/strawberry_shortcake/000202.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/lobster_roll_sandwich/000217.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/551957.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/282113.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/shrimp_and_grits/000676.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/seaweed_salad/000705.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/504258.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/340689.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/261073.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/takoyaki/000194.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/294073.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/baby_back_ribs/000037.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/260545.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/beef_tartare/000545.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/foie_gras/000099.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/497815.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/188948.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/561962.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/48710.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/cannoli/000625.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/baklava/000418.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/caprese_salad/000645.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/omelette/000175.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/cheese_plate/000196.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/gnocchi/000191.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/shrimp_and_grits/000388.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/chicken_quesadilla/000036.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/353622.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/93402.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/croque_madame/000054.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/french_fries/000184.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/cheesecake/000421.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/293159.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/21151.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/crab_cakes/000417.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/486118.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/12547.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/494283.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/367477.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/lobster_bisque/000419.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/hot_and_sour_soup/000655.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/hummus/000202.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/27879.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/506379.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/409824.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/panna_cotta/000419.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/falafel/000229.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/gnocchi/000536.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/red_velvet_cake/000650.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/pizza/000041.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/35242.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/5934.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/chicken_wings/000192.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/26323.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/club_sandwich/000599.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/cheese_plate/000630.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/184606.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/bruschetta/000711.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/strawberry_shortcake/000165.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/omelette/000292.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/220472.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/292649.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/531868.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/460390.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/pork_chop/000374.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/nachos/000009.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/430114.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/543515.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/shrimp_and_grits/000451.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/falafel/000540.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/croque_madame/000152.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/139675.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/293751.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/144182.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/macarons/000690.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/190942.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/breakfast_burrito/000489.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/poutine/000733.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/546117.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/283170.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/227382.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/562622.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/red_velvet_cake/000035.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/214379.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/553735.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/spaghetti_carbonara/000135.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/242695.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/eggs_benedict/000317.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/french_fries/000053.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/164391.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/226161.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/french_onion_soup/000579.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/360611.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/edamame/000070.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/429246.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/572626.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/risotto/000728.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/507087.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/fish_and_chips/000621.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/262242.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/566137.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/146965.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/12544.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/12169.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/440154.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/49957.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/135680.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/345244.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/poutine/000154.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/429990.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/edamame/000171.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/omelette/000580.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/548171.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/255654.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/524167.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/grilled_cheese_sandwich/000088.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/17760.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/28868.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/bibimbap/000058.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/206890.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/437756.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/miso_soup/000418.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/omelette/000288.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/132549.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/435653.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/263434.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/505288.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/pulled_pork_sandwich/000170.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/546649.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/beignets/000165.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/chocolate_mousse/000726.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/ice_cream/000521.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/13876.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/pad_thai/000137.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/555574.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/309434.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/deviled_eggs/000399.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/caesar_salad/000401.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/314766.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/194620.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/382418.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/grilled_cheese_sandwich/000070.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/287328.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/235624.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/482734.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/240511.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/paella/000128.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/ceviche/000216.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/donuts/000033.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/300848.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/cup_cakes/000167.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/ceviche/000015.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/red_velvet_cake/000191.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/265351.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/tacos/000675.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/chicken_wings/000014.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/364508.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/77473.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/ramen/000196.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/548722.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/takoyaki/000552.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/95044.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/61635.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/344067.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/26094.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/167854.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/461018.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/sashimi/000435.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/330535.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/114333.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/pancakes/000184.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/spaghetti_bolognese/000396.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/224961.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/hot_dog/000149.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/347097.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/96622.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/509350.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/french_fries/000325.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/349928.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/tiramisu/000010.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/ceviche/000176.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/hamburger/000560.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/447160.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/83382.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/cannoli/000174.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/beet_salad/000254.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/578020.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/542487.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/192394.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/dumplings/000455.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/clam_chowder/000506.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/161777.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/289663.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/edamame/000375.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/267910.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/177927.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/pancakes/000105.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/52943.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/410817.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/falafel/000486.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/spring_rolls/000591.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/macarons/000747.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/spaghetti_bolognese/000013.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/donuts/000735.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/pork_chop/000174.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/clam_chowder/000234.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/343200.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/58443.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/tiramisu/000604.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/french_onion_soup/000375.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/158250.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/231846.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/475982.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/396775.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/363061.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/461549.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/onion_rings/000117.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/falafel/000128.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/fish_and_chips/000058.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/69923.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/chocolate_cake/000130.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/506356.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/300579.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/230936.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/escargots/000695.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/168607.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/106671.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/125135.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/spaghetti_bolognese/000575.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/nachos/000373.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/bibimbap/000012.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/340929.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/113977.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/511849.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/531349.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/504052.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/pulled_pork_sandwich/000499.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/filet_mignon/000416.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/foie_gras/000678.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/lasagna/000358.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/shrimp_and_grits/000440.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/553407.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/505977.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/bread_pudding/000155.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/508030.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/337189.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/433221.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/seaweed_salad/000327.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/9105.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/484946.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/206656.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/573430.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/91667.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/falafel/000498.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/297972.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/prime_rib/000167.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/234848.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/cheesecake/000166.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/345436.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/320796.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/donuts/000568.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/tuna_tartare/000190.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/341804.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/cannoli/000314.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/491277.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/484171.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/123843.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/carrot_cake/000484.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/151075.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/grilled_cheese_sandwich/000257.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/280450.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/326479.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/18090.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/135322.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/peking_duck/000381.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/nachos/000102.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/73680.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/clam_chowder/000435.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/beef_carpaccio/000533.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/146440.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/pad_thai/000429.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/273592.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/garlic_bread/000002.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/hot_and_sour_soup/000252.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/chicken_quesadilla/000104.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/caesar_salad/000219.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/8290.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/grilled_salmon/000046.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/churros/000281.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/399672.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/dumplings/000035.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/escargots/000147.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/poutine/000121.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/cheese_plate/000433.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/baklava/000462.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/150283.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/17260.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/hummus/000438.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/chicken_curry/000669.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/grilled_cheese_sandwich/000034.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/tacos/000073.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/spaghetti_bolognese/000174.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/french_fries/000113.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/falafel/000004.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/pho/000194.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/551154.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/mussels/000273.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/baklava/000234.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/364913.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/4282.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/71043.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/cannoli/000606.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/pancakes/000006.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/174934.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/greek_salad/000019.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/french_fries/000144.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/frozen_yogurt/000211.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/4891.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/spaghetti_carbonara/000659.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/chicken_curry/000107.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/omelette/000409.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/220786.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/518610.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/469158.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/119469.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/164327.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/135171.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/cannoli/000022.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/grilled_salmon/000171.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/319423.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/grilled_salmon/000537.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/559754.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/bruschetta/000606.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/462477.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/waffles/000641.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/288397.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/beef_tartare/000077.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/483039.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/533677.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/steak/000663.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/91743.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/46519.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/437562.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/hamburger/000361.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/112201.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/cheese_plate/000119.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/poutine/000182.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/hamburger/000401.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/120648.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/ice_cream/000071.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/beef_carpaccio/000351.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/sushi/000102.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/136043.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/beef_tartare/000676.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/565514.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/133821.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/564743.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/churros/000120.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/328758.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/pizza/000461.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/44977.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/409027.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/seaweed_salad/000579.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/risotto/000621.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/beet_salad/000353.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/chicken_wings/000444.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/cheesecake/000643.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/nachos/000041.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/224548.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/308798.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/118840.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/524692.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/chocolate_cake/000521.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/tuna_tartare/000669.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/pad_thai/000479.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/492267.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/491902.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/364867.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/waffles/000234.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/sushi/000504.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/lobster_bisque/000152.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/194820.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/beignets/000340.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/bibimbap/000172.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/207652.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/281122.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/421325.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/churros/000200.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/35760.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/284955.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/316224.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/cheesecake/000615.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/filet_mignon/000043.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/creme_brulee/000417.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/eggs_benedict/000483.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/216304.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/387595.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/samosa/000058.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/gnocchi/000696.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/huevos_rancheros/000342.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/45668.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/pork_chop/000364.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/bibimbap/000076.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/159974.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/gnocchi/000491.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/pad_thai/000349.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/154002.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/372308.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/453704.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/346242.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/hummus/000334.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/393659.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/145048.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/peking_duck/000092.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/509504.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/448801.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/528432.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/hummus/000722.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/412419.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/gnocchi/000466.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/510587.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/72256.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/56716.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/31636.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/steak/000128.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/apple_pie/000040.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/deviled_eggs/000113.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/ravioli/000486.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/pho/000655.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/355652.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/steak/000052.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/french_toast/000714.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/431967.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/pork_chop/000704.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/334751.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/fried_calamari/000638.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/lasagna/000679.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/chocolate_mousse/000049.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/baklava/000380.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/baklava/000186.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/chicken_quesadilla/000202.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/macarons/000180.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/87618.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/clam_chowder/000338.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/falafel/000166.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/367429.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/502848.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/293081.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/327215.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/545108.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/baby_back_ribs/000227.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/355236.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/259809.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/178242.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/donuts/000079.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/breakfast_burrito/000128.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/310875.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/seaweed_salad/000343.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/110937.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/caesar_salad/000168.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/chicken_wings/000142.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/fried_calamari/000367.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/cheesecake/000129.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/pad_thai/000323.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/92034.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/eggs_benedict/000626.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/147788.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/191690.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/hot_dog/000223.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/251910.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/106525.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/256184.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/561785.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/escargots/000107.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/risotto/000175.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/555144.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/spaghetti_bolognese/000601.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/crab_cakes/000106.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/tuna_tartare/000222.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/pho/000338.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/beef_carpaccio/000010.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/strawberry_shortcake/000253.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/omelette/000250.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/shrimp_and_grits/000255.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/spaghetti_carbonara/000216.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/484304.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/hummus/000540.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/499951.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/poutine/000230.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/480734.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/guacamole/000516.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/221060.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/beet_salad/000512.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/271117.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/bibimbap/000384.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/176612.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/lobster_bisque/000135.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/oysters/000144.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/150427.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/454195.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/chicken_wings/000653.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/miso_soup/000564.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/563575.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/554374.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/103485.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/534637.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/omelette/000017.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/validation/poutine/000230.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/266917.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/caesar_salad/000060.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/crab_cakes/000540.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/ceviche/000253.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/457734.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/404071.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/sashimi/000081.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/454172.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/154931.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/441599.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/435783.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/245135.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/324228.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/55417.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/guacamole/000007.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/114404.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/184822.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/76477.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/204138.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/beef_carpaccio/000157.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/340157.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/371503.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/shrimp_and_grits/000249.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/215436.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/180490.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/train/escargots/000147.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/food101/train/sashimi/000661.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
+data/raw/coco_nonfood/115959.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/351787.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/371090.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/88360.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/coco_nonfood/27388.jpg,0,val,COCO,false,safe-val-coco,COCO safe image
+data/raw/food101/validation/ramen/000102.jpg,0,val,Food-101,false,safe-val-food101,Food-101 safe image
