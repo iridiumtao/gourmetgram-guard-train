@@ -11,7 +11,7 @@ Train the food boundary guard and harmful content guard for the GourmetGram safe
 ## Setup
 
 ```bash
-uv sync
+pip install -r requirements.txt
 ```
 
 ## Dataset Provenance
@@ -83,8 +83,8 @@ Resize(256) → CenterCrop(224) → ToTensor() → Normalize(mean=[0.485, 0.456,
 ## Running Tests
 
 ```bash
-uv sync --extra dev
-uv run python -m pytest
+pip install -r requirements.txt
+pytest
 ```
 
 Evaluation regression tests use a few JPEGs under `tests/fixtures/sample_images/` (checked in) so the suite does not require downloading full datasets.
