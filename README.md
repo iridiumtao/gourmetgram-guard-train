@@ -87,6 +87,8 @@ uv sync --extra dev
 uv run python -m pytest
 ```
 
+Evaluation regression tests use a few JPEGs under `tests/fixtures/sample_images/` (checked in) so the suite does not require downloading full datasets.
+
 ## Repository Layout
 
 - `training/`: shared dataset loading, metrics, modeling, and evaluation helpers
